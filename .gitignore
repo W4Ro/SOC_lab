@@ -1,0 +1,35 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*.ovpn
+credentials.json
+secrets.*
+*.secret
+
+# Local configuration and logs
+config.local.*
+*.log
+
+# Virtual machine exports and disks
+*.ova
+*.ovf
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.vmem
+*.vmss
+*.nvram
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
