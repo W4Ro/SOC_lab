@@ -8,18 +8,20 @@ This project provides a structured environment to practice SOC operations, detec
 
 ## Current Phase
 
-**Phase 1 - Infrastructure Deployment**
+**Phase 0 - Design**
 
 ## Architecture
 
-Coming soon — a lab architecture diagram will be added as the environment is deployed.
+The network design, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
+
+A visual architecture diagram will be added during Phase 0.
 
 ## Technologies
 
 - VMware Workstation
 - WSL2 / Docker Desktop
 - Windows Server
-- Windows 11
+- Windows 10
 - Wazuh
 - OpenSearch
 - Sysmon
@@ -28,8 +30,12 @@ Coming soon — a lab architecture diagram will be added as the environment is d
 
 ## Roadmap
 
-- [ ] Phase 1 — Infrastructure Core
-- [ ] Phase 2 — Detection Engineering
-- [ ] Phase 3 — Network Detection
-- [ ] Phase 4 — Incident Response
-- [ ] Phase 5 — Threat Hunting / Purple Team
+- [x] Phase 0 — Design
+- [ ] Phase 1 — Infrastructure
+- [ ] Phase 2 — Validation
+- [ ] Phase 3 — Monitoring
+- [ ] Phase 4 — Attack Simulation
+- [ ] Phase 5 — Detection Engineering
+- [ ] Phase 6 — Incident Response
+- [ ] Phase 7 — Threat Hunting
+- [ ] Phase 8 — Final Documentation
