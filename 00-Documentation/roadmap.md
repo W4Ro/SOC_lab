@@ -19,7 +19,7 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 ## Phase 1 — Infrastructure
 
 - [ ] Créer les LAN Segments VMware (Enterprise-LAN, Attack-LAN, Management-LAN)
-- [ ] Déployer FW-01 (pfSense) et configurer WAN/LAN/OPT1
+- [x] Déployer FW-01 (pfSense) et configurer WAN/LAN/OPT1
 - [ ] Déployer DC-01 (Windows Server 2019) et promouvoir en contrôleur de domaine
 - [ ] Déployer WIN10-01 (Windows 10) et joindre au domaine
 - [ ] Déployer KALI-01 (Kali Linux) sur Attack-LAN
@@ -104,6 +104,6 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 ## Statut actuel
 
-**Phase en cours : Phase 0 — Conception**
+**Phase en cours : Phase 1 — Infrastructure**
 
-Dernière mise à jour : architecture réseau et inventaire des machines finalisés.
+Dernière mise à jour : le 5 août 2026 — FW-01 est opérationnelle avec ses trois interfaces (WAN, LAN et OPT1) configurées. Prochaine étape : création de DC-01.

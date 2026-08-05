@@ -90,3 +90,13 @@ swapfile=C:\wsl-swap.vhdx
 Phase actuelle : **Phase 0 — Conception**.
 
 Cette architecture sera validée et éventuellement ajustée lors du passage en Phase 1 (déploiement infrastructure).
+
+## État d'implémentation
+
+Le design réseau initial est implémenté conformément au plan, sans écart :
+
+- WAN est connecté au NAT VMware.
+- LAN utilise le sous-réseau 10.10.10.0/24.
+- OPT1 utilise le sous-réseau 10.10.20.0/24.
+
+FW-01 est opérationnelle avec ces trois interfaces configurées. Les composants DC-01, WIN10-01, KALI-01 et WAZUH-01 restent à déployer conformément à la roadmap.
