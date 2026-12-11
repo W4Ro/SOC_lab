@@ -2,7 +2,7 @@
 
 ## Statut
 
-FW-01 est déployée et ses interfaces WAN, LAN et OPT1 sont configurées. La finalisation de la configuration via l’interface web reste à effectuer.
+FW-01 est déployée, configurée et mise à jour. Les interfaces WAN, LAN et OPT1 sont opérationnelles ; les règles de filtrage seront resserrées dans une phase ultérieure.
 
 ## Caractéristiques de la machine virtuelle
 
@@ -14,11 +14,13 @@ FW-01 est déployée et ses interfaces WAN, LAN et OPT1 sont configurées. La fi
 | Disque | 12 Go |
 | Système de fichiers | UFS |
 | Table de partition | GPT |
-| Version | pfSense CE 2.8.1-RELEASE (amd64) |
+| Édition | pfSense CE |
+| Installation initiale | pfSense CE 2.8.1-RELEASE (amd64) |
+| Version actuelle | À compléter depuis le Dashboard pfSense après mise à jour vers la dernière version stable |
 
 ## Réseau VMware
 
-Les LAN Segments suivants ont été créés dans VMware Workstation :
+Les LAN Segments suivants ont été créés depuis les paramètres d’une VM VMware Workstation, via le bouton **LAN Segments** :
 
 - SOC-Enterprise-LAN
 - SOC-Attack-LAN
@@ -29,21 +31,27 @@ L’interface WAN est connectée au réseau NAT VMware.
 
 | Interface pfSense | Rôle | Connexion / adressage | DHCP |
 |---|---|---|---|
-| em0 | WAN | NAT VMware, DHCPv4 dynamique (exemple observé : 192.168.241.137/24) | Client DHCP |
+| em0 | WAN | NAT VMware, DHCPv4 dynamique | Client DHCP |
 | em1 | LAN | 10.10.10.1/24, SOC-Enterprise-LAN | 10.10.10.100 à 10.10.10.199 |
 | em2 | OPT1 | 10.10.20.1/24, SOC-Attack-LAN | 10.10.20.100 à 10.10.20.199 |
 
-L’adresse WAN est attribuée dynamiquement et ne constitue pas une adresse statique du lab.
+L’adresse WAN est attribuée dynamiquement et ne constitue pas une adresse fixe du lab.
 
-## Décisions techniques
+## Réglages système
 
-- **UFS plutôt que ZFS** : adapté à la VM limitée à 2 Go de mémoire.
-- **pfSense CE plutôt que pfSense Plus** : version communautaire retenue pour le lab.
-- **pfSense CE 2.8.1-RELEASE** : version stable installée pour le déploiement initial.
+| Paramètre | Valeur |
+|---|---|
+| Hostname | FW-01 |
+| Domaine | soclab.lan |
+| Serveurs DNS | 1.1.1.1, 8.8.8.8 |
+| Fuseau horaire | Africa/Dakar |
+| DNS Server Override | Activé |
 
-## Étapes restantes
+## Règles et accès
 
-- Finaliser la configuration dans l’interface web pfSense.
-- Définir les règles de firewall.
-- Vérifier et ajuster la configuration DNS.
-- Activer et valider OPT1 côté interface graphique.
+- Les options WAN **Block private networks** et **Block bogon networks** sont décochées, car le WAN reçoit une adresse privée via le NAT VMware.
+- LAN conserve sa règle de passage par défaut.
+- OPT1 dispose temporairement d’une règle : **Pass / Any / source: OPT1 subnets / destination: any**, avec la description Allow Attack-LAN to any (lab temporaire).
+- La règle OPT1 est volontairement permissive pour le lab et devra être resserrée lors d’une phase ultérieure.
+- L’interface web est accessible depuis Enterprise-LAN à https://10.10.10.1. Le certificat est auto-signé.
+- Le mot de passe administrateur par défaut a été changé et n’est pas documenté dans ce dépôt.

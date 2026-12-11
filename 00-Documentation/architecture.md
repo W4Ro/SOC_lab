@@ -52,7 +52,7 @@ Une fois l'installation terminée, l'accès Internet pourra être restreint par 
 
 ### Implémentation VMware Workstation
 
-Les segments isolés Enterprise-LAN, Attack-LAN et Management-LAN sont créés avec la fonctionnalité **LAN Segments** de VMware Workstation Pro (`Edit → Virtual Network Editor → LAN Segments`) plutôt qu'avec des VMnet personnalisés numérotés. Ce choix évite les problèmes de communication bidirectionnelle rencontrés avec plusieurs VMnet personnalisés et n'interfère pas avec la configuration réseau de la machine hôte.
+Les segments isolés Enterprise-LAN et Attack-LAN sont créés avec la fonctionnalité **LAN Segments** de VMware Workstation Pro, depuis les paramètres d’une VM via le bouton **LAN Segments**, plutôt qu'avec des VMnet personnalisés numérotés. Ce choix évite les problèmes de communication bidirectionnelle rencontrés avec plusieurs VMnet personnalisés et n'interfère pas avec la configuration réseau de la machine hôte. Management-LAN reste réservé pour une phase ultérieure.
 
 ### Choix des systèmes d'exploitation
 
@@ -87,7 +87,7 @@ swapfile=C:\wsl-swap.vhdx
 
 ## Statut
 
-Phase actuelle : **Phase 0 — Conception**.
+Phase actuelle : **Phase 1 — Infrastructure**.
 
 Cette architecture sera validée et éventuellement ajustée lors du passage en Phase 1 (déploiement infrastructure).
 
@@ -99,4 +99,6 @@ Le design réseau initial est implémenté conformément au plan, sans écart :
 - LAN utilise le sous-réseau 10.10.10.0/24.
 - OPT1 utilise le sous-réseau 10.10.20.0/24.
 
-FW-01 est opérationnelle avec ces trois interfaces configurées. Les composants DC-01, WIN10-01, KALI-01 et WAZUH-01 restent à déployer conformément à la roadmap.
+Le design réseau initial est implémenté sans écart de plan d’adressage : LAN utilise 10.10.10.0/24 et OPT1 utilise 10.10.20.0/24. Management-LAN (10.10.30.0/24) reste réservé.
+
+FW-01 est opérationnelle avec ses trois interfaces configurées et KALI-01 est validée sur Attack-LAN. La règle OPT1 temporaire autorise Attack-LAN vers toute destination ; elle sera resserrée dans une phase ultérieure. Les composants DC-01, WIN10-01 et WAZUH-01 restent à déployer conformément à la roadmap.

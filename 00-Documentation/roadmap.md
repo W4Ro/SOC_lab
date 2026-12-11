@@ -18,11 +18,11 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 ## Phase 1 — Infrastructure
 
-- [ ] Créer les LAN Segments VMware (Enterprise-LAN, Attack-LAN, Management-LAN)
+- [x] Créer les LAN Segments VMware (SOC-Enterprise-LAN, SOC-Attack-LAN)
 - [x] Déployer FW-01 (pfSense) et configurer WAN/LAN/OPT1
 - [ ] Déployer DC-01 (Windows Server 2019) et promouvoir en contrôleur de domaine
 - [ ] Déployer WIN10-01 (Windows 10) et joindre au domaine
-- [ ] Déployer KALI-01 (Kali Linux) sur Attack-LAN
+- [x] Déployer KALI-01 (Kali Linux) sur Attack-LAN
 - [ ] Configurer .wslconfig (memory/swap) et déployer Wazuh via Docker
 
 **Livrable :** toutes les machines opérationnelles et capables de communiquer selon le plan réseau défini en Phase 0.
@@ -31,6 +31,8 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 ## Phase 2 — Validation
 
+- [x] Vérifier la connectivité KALI-01 → pfSense (10.10.20.1)
+- [x] Vérifier la connectivité KALI-01 → Internet (8.8.8.8)
 - [ ] Vérifier la connectivité entre chaque zone réseau (ping, routes)
 - [ ] Vérifier les règles pfSense (accès Internet sortant, isolation entre zones)
 - [ ] Vérifier que DC-01 et WIN10-01 sont bien joints au domaine
@@ -106,4 +108,4 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 **Phase en cours : Phase 1 — Infrastructure**
 
-Dernière mise à jour : le 5 août 2026 — FW-01 est opérationnelle avec ses trois interfaces (WAN, LAN et OPT1) configurées. Prochaine étape : création de DC-01.
+Dernière mise à jour : FW-01 et KALI-01 sont opérationnelles. Prochaine étape : création de DC-01.

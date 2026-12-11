@@ -8,13 +8,13 @@ This project provides a structured environment to practice SOC operations, detec
 
 ## Current Phase
 
-**Phase 0 - Design**
+**Phase 1 - Infrastructure Deployment (in progress)**
 
 ## Architecture
 
 The network design, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
 
-A visual architecture diagram will be added during Phase 0.
+A visual architecture diagram will be added as the lab is expanded.
 
 ## Technologies
 
@@ -31,7 +31,7 @@ A visual architecture diagram will be added during Phase 0.
 ## Roadmap
 
 - [x] Phase 0 — Design
-- [ ] Phase 1 — Infrastructure
+- [ ] Phase 1 — Infrastructure (FW-01 and KALI-01 complete; DC-01, WIN10-01, and Wazuh pending)
 - [ ] Phase 2 — Validation
 - [ ] Phase 3 — Monitoring
 - [ ] Phase 4 — Attack Simulation
