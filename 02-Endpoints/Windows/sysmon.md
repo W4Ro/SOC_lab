@@ -28,6 +28,6 @@ La signature de Sysmon a été vérifiée avant l’installation. Les événemen
 
 ## Preuves
 
-![Installation de Sysmon](../../06-Reports/screenshots/win10-sysmon-installation.png)
+![Installation de Sysmon](screenshots/win10-sysmon-installation.png)
 
-![Événements Sysmon](../../06-Reports/screenshots/win10-sysmon-events.png)
+![Événements Sysmon](screenshots/win10-sysmon-events.png)

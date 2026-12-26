@@ -15,4 +15,4 @@ KALI-01 a été temporairement connectée à Enterprise-LAN pour accéder à l�
 
 ## Preuve
 
-![Connectivité KALI-01](../../06-Reports/screenshots/kali-connectivity.png)
+![Connectivité KALI-01](screenshots/kali-connectivity.png)
