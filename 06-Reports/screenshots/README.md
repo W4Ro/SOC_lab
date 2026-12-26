@@ -1,8 +1,5 @@
-# Captures d'écran à ajouter
+# Captures d'écran
 
-Les captures suivantes seront ajoutées manuellement :
+Les captures sont actuellement conservées localement et ne sont pas encore ajoutées au dépôt. Elles ne sont pas référencées ici tant qu’elles n’ont pas été revues, renommées et vérifiées pour l’absence de données sensibles.
 
-- Installation de FW-01.
-- Dashboard pfSense indiquant la version installée.
-- Liste des règles firewall OPT1.
-- Résultats des pings depuis KALI-01.
+La documentation doit uniquement référencer des images réellement ajoutées dans ce dossier.

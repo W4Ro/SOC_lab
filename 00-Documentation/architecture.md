@@ -101,4 +101,8 @@ Le design réseau initial est implémenté conformément au plan, sans écart :
 
 Le design réseau initial est implémenté sans écart de plan d’adressage : LAN utilise 10.10.10.0/24 et OPT1 utilise 10.10.20.0/24. Management-LAN (10.10.30.0/24) reste réservé.
 
-FW-01 est opérationnelle avec ses trois interfaces configurées et KALI-01 est validée sur Attack-LAN. La règle OPT1 temporaire autorise Attack-LAN vers toute destination ; elle sera resserrée dans une phase ultérieure. Les composants DC-01, WIN10-01 et WAZUH-01 restent à déployer conformément à la roadmap.
+FW-01 est opérationnelle avec ses trois interfaces configurées et KALI-01 est validée sur Attack-LAN. La règle OPT1 temporaire autorise Attack-LAN vers toute destination ; elle sera resserrée dans une phase ultérieure. DC-01 et WIN10-01 sont déployés.
+
+### Déviation temporaire — Wazuh
+
+Wazuh est temporairement préparé sur l’hôte, avec une liaison au lab via l’interface VMnet8 locale, plutôt que sur une VM WAZUH-01 dédiée. Management-LAN et l’adresse 10.10.30.10 restent réservés pour ce futur déploiement. La pile Wazuh n’est pas encore démarrée ni validée.

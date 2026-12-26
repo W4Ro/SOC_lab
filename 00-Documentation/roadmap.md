@@ -20,10 +20,10 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 - [x] Créer les LAN Segments VMware (SOC-Enterprise-LAN, SOC-Attack-LAN)
 - [x] Déployer FW-01 (pfSense) et configurer WAN/LAN/OPT1
-- [ ] Déployer DC-01 (Windows Server 2019) et promouvoir en contrôleur de domaine
-- [ ] Déployer WIN10-01 (Windows 10) et joindre au domaine
+- [x] Déployer DC-01 (Windows Server 2019) et promouvoir en contrôleur de domaine
+- [x] Déployer WIN10-01 (Windows 10) et joindre au domaine
 - [x] Déployer KALI-01 (Kali Linux) sur Attack-LAN
-- [ ] Configurer .wslconfig (memory/swap) et déployer Wazuh via Docker
+- [ ] Démarrer et valider Wazuh via Docker (préparation terminée, validation en cours)
 
 **Livrable :** toutes les machines opérationnelles et capables de communiquer selon le plan réseau défini en Phase 0.
 
@@ -35,7 +35,7 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 - [x] Vérifier la connectivité KALI-01 → Internet (8.8.8.8)
 - [ ] Vérifier la connectivité entre chaque zone réseau (ping, routes)
 - [ ] Vérifier les règles pfSense (accès Internet sortant, isolation entre zones)
-- [ ] Vérifier que DC-01 et WIN10-01 sont bien joints au domaine
+- [x] Vérifier que DC-01 et WIN10-01 sont bien joints au domaine
 - [ ] Vérifier l'accès au dashboard Wazuh depuis le réseau Management-LAN
 
 **Livrable :** checklist de validation infrastructure entièrement cochée.
@@ -44,7 +44,7 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 ## Phase 3 — Monitoring
 
-- [ ] Installer Sysmon sur WIN10-01 (config SwiftOnSecurity)
+- [x] Installer Sysmon sur WIN10-01 (config SwiftOnSecurity)
 - [ ] Installer l'agent Wazuh sur DC-01 et WIN10-01
 - [ ] Vérifier la remontée des logs (Security Events, Sysmon, PowerShell) dans Wazuh
 - [ ] Configurer les premiers dashboards Wazuh/OpenSearch
@@ -108,4 +108,4 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 **Phase en cours : Phase 1 — Infrastructure**
 
-Dernière mise à jour : FW-01 et KALI-01 sont opérationnelles. Prochaine étape : création de DC-01.
+Dernière mise à jour : FW-01, KALI-01, DC-01 et WIN10-01 sont opérationnelles. Wazuh est préparé sur l’hôte mais reste à démarrer et à valider.

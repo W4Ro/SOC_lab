@@ -6,7 +6,7 @@
 - **pfSense CE plutôt que Plus** : l’édition communautaire répond aux besoins du lab.
 - **Branche stable** : la version stable est privilégiée ; la bêta 26.10 n’est pas utilisée.
 - **LAN Segments plutôt que VMnet personnalisés** : cette approche évite les problèmes de communication entre plusieurs interfaces sous VMware Workstation.
-- **Domaine soclab.lan plutôt que soclab.local** : pfSense déconseille .local en raison des conflits possibles avec mDNS/Avahi. Ce domaine servira également pour Active Directory.
+- **Domaine soclab.lan plutôt qu’un suffixe .local** : pfSense déconseille .local en raison des conflits possibles avec mDNS/Avahi. Ce domaine servira également pour Active Directory.
 
 ## Problèmes rencontrés et solutions
 

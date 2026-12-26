@@ -9,6 +9,8 @@
 *.cer
 *.crt
 *.ovpn
+wazuh_indexer_ssl_certs/
+.wslconfig
 credentials.json
 secrets.*
 *.secret

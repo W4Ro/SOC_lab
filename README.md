@@ -10,9 +10,11 @@ This project provides a structured environment to practice SOC operations, detec
 
 **Phase 1 - Infrastructure Deployment (in progress)**
 
+FW-01, KALI-01, DC-01, and WIN10-01 are deployed. Wazuh is prepared on the host and awaiting startup and validation.
+
 ## Architecture
 
-The network design, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
+The lab uses segmented Enterprise and Attack networks behind pfSense. The intended Management network remains reserved; Wazuh is temporarily hosted on the local machine during initial deployment. The network design, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
 
 A visual architecture diagram will be added as the lab is expanded.
 
@@ -31,7 +33,7 @@ A visual architecture diagram will be added as the lab is expanded.
 ## Roadmap
 
 - [x] Phase 0 — Design
-- [ ] Phase 1 — Infrastructure (FW-01 and KALI-01 complete; DC-01, WIN10-01, and Wazuh pending)
+- [ ] Phase 1 — Infrastructure (FW-01, KALI-01, DC-01, and WIN10-01 complete; Wazuh validation pending)
 - [ ] Phase 2 — Validation
 - [ ] Phase 3 — Monitoring
 - [ ] Phase 4 — Attack Simulation
