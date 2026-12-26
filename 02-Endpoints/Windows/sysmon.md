@@ -25,3 +25,9 @@ La signature de Sysmon a été vérifiée avant l’installation. Les événemen
 
 - Vérifier le placement de WIN10-01 dans l’OU Workstations.
 - Connecter l’agent Wazuh lorsque la plateforme SIEM sera validée.
+
+## Preuves
+
+![Installation de Sysmon](../../06-Reports/screenshots/win10-sysmon-installation.png)
+
+![Événements Sysmon](../../06-Reports/screenshots/win10-sysmon-events.png)
