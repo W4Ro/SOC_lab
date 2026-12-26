@@ -10,7 +10,7 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 - [x] Concevoir l'architecture réseau (architecture.md)
 - [x] Définir l'inventaire des machines (OS, IP, RAM, rôle)
 - [x] Définir le plan d'adressage IP
-- [ ] Réaliser un diagramme d'architecture visuel (Draw.io / Excalidraw)
+- [x] Réaliser un diagramme d'architecture visuel (Mermaid dans `architecture.md`)
 
 **Livrable :** 00-Documentation/architecture.md complet et validé.
 

@@ -9,21 +9,27 @@ Méthodologie adoptée : **conception avant déploiement**
 
 ## Schéma réseau
 
-```
-                    Internet
-                        │
-                  VMware NAT
-                        │
-                 FW-01 (pfSense)
-                        │
-        ┌───────────────┼────────────────┐
-        │               │                │
- Enterprise-LAN    Attack-LAN      Management-LAN
- 10.10.10.0/24     10.10.20.0/24   10.10.30.0/24
-        │               │                │
- DC-01            KALI-01          WAZUH-01
- WIN10-01                          (Docker/WSL2 au départ,
-                                    VM dédiée possible plus tard)
+```mermaid
+flowchart TB
+    INET["Internet"] --> NAT["VMware NAT"]
+    NAT --> FW["FW-01 (pfSense CE)"]
+
+    subgraph ENT["Enterprise-LAN (10.10.10.0/24)"]
+        DC["DC-01 · Windows Server 2019 · 10.10.10.10"]
+        WIN["WIN10-01 · Windows 10 + Sysmon · 10.10.10.20"]
+    end
+
+    subgraph ATK["Attack-LAN (10.10.20.0/24)"]
+        KALI["KALI-01 · Kali Linux · 10.10.20.x (DHCP)"]
+    end
+
+    subgraph MGMT["Management-LAN (10.10.30.0/24 - réservé)"]
+        WAZUH["WAZUH-01 · Docker/WSL2 · 10.10.30.10 (réservé)"]
+    end
+
+    FW -->|"LAN em1 (.1)"| ENT
+    FW -->|"OPT1 em2 (.1)"| ATK
+    FW -.->|"Réservé"| MGMT
 ```
 
 ## Justification des choix

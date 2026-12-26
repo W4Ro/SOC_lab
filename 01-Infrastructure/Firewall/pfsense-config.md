@@ -11,12 +11,12 @@ FW-01 est déployée, configurée et mise à jour. Les interfaces WAN, LAN et OP
 | Nom de la VM | FW-01 |
 | vCPU | 1 |
 | Mémoire | 2 Go |
-| Disque | 12 Go |
-| Système de fichiers | UFS |
+| Disque | 10 Go (observé sur le Dashboard pfSense) |
+| Système de fichiers | ZFS (observé sur le Dashboard pfSense) |
 | Table de partition | GPT |
 | Édition | pfSense CE |
 | Installation initiale | pfSense CE 2.8.1-RELEASE (amd64) |
-| Version actuelle | À compléter depuis le Dashboard pfSense après mise à jour vers la dernière version stable |
+| Version actuelle | pfSense CE 2.9.2-RELEASE (amd64) |
 
 ## Réseau VMware
 
@@ -54,4 +54,4 @@ L’adresse WAN est attribuée dynamiquement et ne constitue pas une adresse fix
 - OPT1 dispose temporairement d’une règle : **Pass / Any / source: OPT1 subnets / destination: any**, avec la description Allow Attack-LAN to any (lab temporaire).
 - La règle OPT1 est volontairement permissive pour le lab et devra être resserrée lors d’une phase ultérieure.
 - L’interface web est accessible depuis Enterprise-LAN à https://10.10.10.1. Le certificat est auto-signé.
-- Le mot de passe administrateur par défaut a été changé et n’est pas documenté dans ce dépôt.
+- Le mot de passe administrateur par défaut doit être vérifié comme changé (alerte « default value » visible sur les captures locales du 25/12/2026) et n’est pas documenté dans ce dépôt.

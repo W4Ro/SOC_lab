@@ -2,7 +2,7 @@
 
 ## Décisions techniques
 
-- **UFS plutôt que ZFS** : le système de fichiers UFS est retenu pour une VM limitée à 2 Go de RAM.
+- **UFS recommandé / ZFS observé** : UFS avait été retenu sur le papier pour une VM limitée en RAM, mais le Dashboard de FW-01 indique un déploiement actuel en **ZFS (10 Go)** — écart documenté pour garder la doc alignée avec l’instance réelle.
 - **pfSense CE plutôt que Plus** : l’édition communautaire répond aux besoins du lab.
 - **Branche stable** : la version stable est privilégiée ; la bêta 26.10 n’est pas utilisée.
 - **LAN Segments plutôt que VMnet personnalisés** : cette approche évite les problèmes de communication entre plusieurs interfaces sous VMware Workstation.

@@ -14,9 +14,18 @@ FW-01, KALI-01, DC-01, and WIN10-01 are deployed. Wazuh is prepared on the host 
 
 ## Architecture
 
-The lab uses segmented Enterprise and Attack networks behind pfSense. The intended Management network remains reserved; Wazuh is temporarily hosted on the local machine during initial deployment. The network design, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
+The lab uses segmented Enterprise and Attack networks behind pfSense. The intended Management network remains reserved; Wazuh is temporarily hosted on the local machine during initial deployment. The network design, Mermaid diagram, host inventory, addressing plan, and implementation decisions are documented in [architecture.md](00-Documentation/architecture.md).
 
-A visual architecture diagram will be added as the lab is expanded.
+## Repository Structure
+
+| Folder | Purpose |
+|---|---|
+| `00-Documentation/` | Architecture, roadmap, objectives, lessons learned |
+| `01-Infrastructure/` | FW-01 (pfSense), DC-01 (Active Directory), KALI-01 |
+| `02-Endpoints/` | Windows endpoint telemetry (Sysmon) |
+| `03-SIEM/` | Wazuh deployment notes |
+| `02-Validation/` – `07-Threat-Hunting/` | Reserved phase folders aligned with the roadmap |
+| `06-Reports/screenshots/` | Summary/report screenshots (component captures live next to their docs) |
 
 ## Technologies
 

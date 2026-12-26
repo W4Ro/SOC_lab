@@ -27,6 +27,8 @@ La signature de Sysmon a été vérifiée avant l’installation. Les événemen
 
 ## Preuves
 
+![WIN10-01 joint au domaine soclab.lan](screenshots/win10-domain-join.png)
+
 ![Installation de Sysmon](screenshots/win10-sysmon-installation.png)
 
 ![Événements Sysmon](screenshots/win10-sysmon-events.png)
