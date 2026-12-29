@@ -10,6 +10,8 @@
 - Les certificats nécessaires ont été générés localement et ne sont pas versionnés.
 - Le fichier de configuration WSL2 prévoit 6 Go de mémoire, 4 Go de swap et vm.max_map_count=262144.
 
+![Préparation Kiri 0.3.4, vm.max_map_count et clone wazuh-docker v4.14.12](screenshots/wazuh-kiri-prep.png)
+
 ## Exposition réseau restreinte
 
 | Ports | Liaison |

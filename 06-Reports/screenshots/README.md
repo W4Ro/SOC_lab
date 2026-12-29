@@ -8,3 +8,4 @@ Les captures de mise en œuvre sont stockées près de la documentation du compo
 - Active Directory : 01-Infrastructure/Active-Directory/screenshots/
 - KALI-01 : 01-Infrastructure/Endpoints/screenshots/
 - Sysmon : 02-Endpoints/Windows/screenshots/
+- Wazuh : 03-SIEM/Wazuh/screenshots/

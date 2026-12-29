@@ -31,6 +31,10 @@ L’agent apparaît **Active** dans le dashboard Wazuh.
 
 ![WIN10-01 actif dans Wazuh](../../02-Endpoints/Windows/screenshots/win10-wazuh-agent-active.png)
 
+## Installation de l’agent et collecte Sysmon
+
+![Installation de l'agent Wazuh 4.14.12 et configuration Sysmon sur WIN10-01](screenshots/win10-wazuh-agent-install.png)
+
 ## Validation Sysmon
 
 Dans le dashboard : `☰ → Explore → Discover`.
@@ -57,6 +61,14 @@ L’événement concernait la création d’une DLL sous `C:\Windows\SoftwareDis
 Le fichier était présent et sa signature Authenticode était `Valid`. Le chemin et le processus sont cohérents avec Windows Update. Aucune exécution suspecte n’a été observée.
 
 **Verdict :** activité probablement légitime de Windows Update, faux positif confirmé après vérification de signature et de contexte.
+
+![Vérification Authenticode et SHA-256 de fvereseal.dll](screenshots/win10-rule-92219-signature-check.png)
+
+## Posture de sécurité (SCA et vulnérabilités)
+
+![Audit SCA CIS Windows 10 Enterprise Benchmark v4.0.0](screenshots/win10-wazuh-sca-cis.png)
+
+![Détection de vulnérabilités WIN10-01](screenshots/win10-wazuh-vulnerabilities.png)
 
 ## Suite
 
