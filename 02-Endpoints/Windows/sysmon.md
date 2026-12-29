@@ -32,3 +32,9 @@ La signature de Sysmon a été vérifiée avant l’installation. Les événemen
 ![Installation de Sysmon](screenshots/win10-sysmon-installation.png)
 
 ![Événements Sysmon](screenshots/win10-sysmon-events.png)
+
+## État validé — 29/12/2026
+
+Les événements Sysmon de WIN10-01 sont collectés par l’agent Wazuh et visibles dans le dashboard. Un événement Event ID 11 a déclenché la règle 92219; la DLL du cache Windows Update avait une signature Authenticode valide et l’activité a été classée bénigne.
+
+![Agent WIN10-01 actif dans Wazuh](screenshots/win10-wazuh-agent-active.png)

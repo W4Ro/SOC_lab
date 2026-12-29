@@ -31,7 +31,7 @@ L’interface WAN est connectée au réseau NAT VMware.
 
 | Interface pfSense | Rôle | Connexion / adressage | DHCP |
 |---|---|---|---|
-| em0 | WAN | NAT VMware, DHCPv4 dynamique | Client DHCP |
+| em0 | WAN | NAT VMware (`VMnet8`, `192.168.241.0/24`), DHCPv4 dynamique | Client DHCP |
 | em1 | LAN | 10.10.10.1/24, SOC-Enterprise-LAN | 10.10.10.100 à 10.10.10.199 |
 | em2 | OPT1 | 10.10.20.1/24, SOC-Attack-LAN | 10.10.20.100 à 10.10.20.199 |
 

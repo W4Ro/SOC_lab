@@ -23,7 +23,7 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 - [x] Déployer DC-01 (Windows Server 2019) et promouvoir en contrôleur de domaine
 - [x] Déployer WIN10-01 (Windows 10) et joindre au domaine
 - [x] Déployer KALI-01 (Kali Linux) sur Attack-LAN
-- [ ] Démarrer et valider Wazuh via Docker (préparation terminée, validation en cours)
+- [x] Démarrer et valider Wazuh via Docker (Wazuh 4.14.12 + Kiri 0.3.4 actifs)
 
 **Livrable :** toutes les machines opérationnelles et capables de communiquer selon le plan réseau défini en Phase 0.
 
@@ -45,8 +45,10 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 ## Phase 3 — Monitoring
 
 - [x] Installer Sysmon sur WIN10-01 (config SwiftOnSecurity)
-- [ ] Installer l'agent Wazuh sur DC-01 et WIN10-01
-- [ ] Vérifier la remontée des logs (Security Events, Sysmon, PowerShell) dans Wazuh
+- [x] Installer l'agent Wazuh sur WIN10-01
+- [ ] Installer l'agent Wazuh sur DC-01
+- [x] Vérifier la remontée des logs Sysmon de WIN10-01 dans Wazuh
+- [ ] Vérifier la remontée des logs Security Events et PowerShell dans Wazuh
 - [ ] Configurer les premiers dashboards Wazuh/OpenSearch
 
 **Livrable :** logs visibles et exploitables dans le dashboard Wazuh.
@@ -106,6 +108,6 @@ Méthodologie : chaque phase est validée avant de passer à la suivante (« des
 
 ## Statut actuel
 
-**Phase en cours : Phase 1 — Infrastructure**
+**Phase en cours : Phases 2 / 3 — Validation & Monitoring**
 
-Dernière mise à jour : FW-01, KALI-01, DC-01 et WIN10-01 sont opérationnelles. Wazuh est préparé sur l’hôte mais reste à démarrer et à valider.
+Dernière mise à jour (29/12/2026) : FW-01, KALI-01, DC-01, WIN10-01 et Wazuh 4.14.12 (avec Kiri 0.3.4) sont opérationnels. WIN10-01 est `Active` dans le dashboard, inventaire reçu et événements Sysmon décodés. Prochaines étapes : validation des journaux Windows Security/PowerShell, puis installation de l’agent sur DC-01.

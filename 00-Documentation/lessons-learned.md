@@ -41,3 +41,7 @@
 | Problème | Cause | Solution |
 |---|---|---|
 | Événement « bloc défectueux » signalé sur DC-01 | À compléter après vérifications | Résultat des vérifications : à compléter |
+
+## Publication Wazuh avec Kiri sous Windows
+
+Le binding direct `192.168.241.1:1514/1515` échouait avec `Address not available (os error 99)`. Après publication loopback, la reprise directe des ports renvoyait `WinError 10048`. La solution validée est de publier Kiri sur `127.0.0.1:11514/11515` et d’utiliser un relais Python limité à `192.168.241.0/24` sur `1514/1515`.

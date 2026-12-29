@@ -8,9 +8,9 @@ This project provides a structured environment to practice SOC operations, detec
 
 ## Current Phase
 
-**Phase 1 - Infrastructure Deployment (in progress)**
+**Phase 1 Complete — Phase 2/3 Validation in Progress**
 
-FW-01, KALI-01, DC-01, and WIN10-01 are deployed. Wazuh is prepared on the host and awaiting startup and validation.
+FW-01, KALI-01, DC-01, WIN10-01, and Wazuh 4.14.12 (with Kiri 0.3.4) are running. The WIN10-01 agent (`10.10.10.20`) is `Active` in Wazuh with Sysmon events decoded (see [validation-win10-01.md](03-SIEM/Wazuh/validation-win10-01.md)). Next steps: validate Windows Security/PowerShell logs and enroll DC-01.
 
 ## Architecture
 
@@ -42,9 +42,9 @@ The lab uses segmented Enterprise and Attack networks behind pfSense. The intend
 ## Roadmap
 
 - [x] Phase 0 — Design
-- [ ] Phase 1 — Infrastructure (FW-01, KALI-01, DC-01, and WIN10-01 complete; Wazuh validation pending)
+- [x] Phase 1 — Infrastructure (FW-01, KALI-01, DC-01, WIN10-01, and Wazuh active)
 - [ ] Phase 2 — Validation
-- [ ] Phase 3 — Monitoring
+- [ ] Phase 3 — Monitoring (WIN10-01 + Sysmon active; Security/PowerShell logs & DC-01 pending)
 - [ ] Phase 4 — Attack Simulation
 - [ ] Phase 5 — Detection Engineering
 - [ ] Phase 6 — Incident Response

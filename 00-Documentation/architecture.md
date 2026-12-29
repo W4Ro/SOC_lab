@@ -99,16 +99,15 @@ Cette architecture sera validée et éventuellement ajustée lors du passage en 
 
 ## État d'implémentation
 
-Le design réseau initial est implémenté conformément au plan, sans écart :
+Le design réseau initial est implémenté sans écart de plan d’adressage :
 
-- WAN est connecté au NAT VMware.
-- LAN utilise le sous-réseau 10.10.10.0/24.
-- OPT1 utilise le sous-réseau 10.10.20.0/24.
-
-Le design réseau initial est implémenté sans écart de plan d’adressage : LAN utilise 10.10.10.0/24 et OPT1 utilise 10.10.20.0/24. Management-LAN (10.10.30.0/24) reste réservé.
+- WAN est connecté au NAT VMware (`VMnet8`, `192.168.241.0/24`).
+- LAN utilise le sous-réseau `10.10.10.0/24`.
+- OPT1 utilise le sous-réseau `10.10.20.0/24`.
+- Management-LAN (`10.10.30.0/24`) reste réservé.
 
 FW-01 est opérationnelle avec ses trois interfaces configurées et KALI-01 est validée sur Attack-LAN. La règle OPT1 temporaire autorise Attack-LAN vers toute destination ; elle sera resserrée dans une phase ultérieure. DC-01 et WIN10-01 sont déployés.
 
 ### Déviation temporaire — Wazuh
 
-Wazuh est temporairement préparé sur l’hôte, avec une liaison au lab via l’interface VMnet8 locale, plutôt que sur une VM WAZUH-01 dédiée. Management-LAN et l’adresse 10.10.30.10 restent réservés pour ce futur déploiement. La pile Wazuh n’est pas encore démarrée ni validée.
+Wazuh 4.14.12 fonctionne temporairement sur l’hôte avec Kiri 0.3.4 (`127.0.0.1:11514/11515`), exposé aux VMs du lab via un relais TCP Python sur l’interface VMnet8 privée (`192.168.241.1:1514/1515`, clients limités à `192.168.241.0/24`), plutôt que sur une VM `WAZUH-01` dédiée. Management-LAN et l’adresse `10.10.30.10` restent réservés pour ce futur déploiement. WIN10-01 (`10.10.10.20`) est actif dans Wazuh ; DC-01 reste à enrôler.

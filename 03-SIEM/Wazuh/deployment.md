@@ -1,8 +1,8 @@
-# Wazuh — Préparation du déploiement
+# Wazuh — Déploiement
 
 ## Statut
 
-**En cours — non validé.** Wazuh est préparé sur l’hôte avec le moteur Kiri 0.3.4 ; le démarrage et la validation de la plateforme restent à effectuer.
+**Opérationnel pour WIN10-01 (validé le 29/12/2026).** Wazuh 4.14.12 fonctionne sur l’hôte avec le moteur Kiri 0.3.4 ; l’agent WIN10-01 (`10.10.10.20`) est `Active` et des événements Sysmon sont décodés dans le dashboard.
 
 ## Préparation réalisée
 
@@ -12,16 +12,18 @@
 
 ## Exposition réseau restreinte
 
-| Ports | Liaison prévue |
+| Ports | Liaison |
 |---|---|
-| 1514, 1515 | Interface VMnet8 locale uniquement |
-| 514, 55000, 9200, 443 | 127.0.0.1 uniquement |
+| 1514, 1515 (relais TCP Python) | `192.168.241.1` (VMnet8 privée, clients limités à `192.168.241.0/24`) |
+| 11514, 11515 (Kiri interne) | `127.0.0.1` uniquement (redirige vers `1514/1515` du conteneur Wazuh) |
+| 514, 55000, 9200, 443 | `127.0.0.1` uniquement |
 
-Les adresses précises ne sont volontairement pas documentées afin de ne pas exposer la configuration réseau de l’hôte.
+Seules des adresses privées RFC 1918 du réseau VMware local sont documentées pour la reproductibilité du TP ; aucun secret, certificat ni adresse publique n’est versionné.
+
+Voir [relay-windows.md](relay-windows.md) et [validation-win10-01.md](validation-win10-01.md).
 
 ## À faire
 
-- Démarrer et valider la pile Wazuh.
-- Modifier les mots de passe par défaut.
-- Configurer le pare-feu Windows de l’hôte.
-- Déployer et valider les agents Wazuh.
+- Vérifier que tous les mots de passe par défaut sont modifiés.
+- Valider les journaux Windows Security et PowerShell sur WIN10-01.
+- Déployer et valider l’agent Wazuh sur DC-01.
